@@ -4,7 +4,7 @@
 ///////////////////////////////////// ここからが他ファイルとの関係 ////////////////////////////////////////////////////////////
 
 import "./style.css";
-import { members, getImageUrl, type Member, type Work, type ProfileItem } from "./data";
+import { members, getImageUrl, type Member, type Work, type ProfileItem, type QAndA } from "./data";
 
 const SITE_TITLE = "28卒 ゲーム作品ポートフォリオ";
 
@@ -76,6 +76,21 @@ function hobbyCardHtml(member: Member, label: string, item: ProfileItem): string
             <span class="label">${label}</span>
             <p class="hobby-text">${item.text}</p>
         </div>
+    </div>`;
+}
+
+// Q&A 1つ分のカードを作る（写真があれば、答えの下に出す）
+function qaCardHtml(member: Member, qa: QAndA): string {
+    const url = qa.photo ? getImageUrl(member.id, qa.photo) : undefined;
+    const qaPhotoHtml = url
+        ? `<img class="qa-photo" src="${url}" alt="${qa.question}の写真" loading="lazy" />`
+        : "";
+
+    return `
+    <div class="qa-card card">
+        <p class="qa-row"><span class="qa-mark">Q.</span><span class="qa-question">${qa.question}</span></p>
+        <p class="qa-row"><span class="qa-mark">A.</span><span>${qa.answer}</span></p>
+        ${qaPhotoHtml}
     </div>`;
 }
 
@@ -151,9 +166,8 @@ function renderMemberPage(member: Member) {
 
         <section class="section">
             <h2 class="section-title">Q&amp;A</h2>
-            <div class="qa-card card">
-                <p class="qa-row"><span class="qa-mark">Q.</span><span class="qa-question">${member.qa.question}</span></p>
-                <p class="qa-row"><span class="qa-mark">A.</span><span>${member.qa.answer}</span></p>
+            <div class="qa-list">
+                ${(Array.isArray(member.qa) ? member.qa : [member.qa]).map((qa) => qaCardHtml(member, qa)).join("")}
             </div>
         </section>
 

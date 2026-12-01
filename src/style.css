@@ -62,16 +62,15 @@ body {
   gap: 12px;
 }
 
-/* 白い四角のロゴ（仮） */
+/* 左上のロゴ：白い四角の中に学園のロゴ画像 */
 .logo img {
+  display: block;
   width: 60px;
   height: 60px;
+  padding: 3px;                /* ロゴと白い四角のふちの間のすき間 */
   border-radius: 8px;
-  padding: 3px;                /* ロゴ画像と白い四角のふちの間のすき間 */
   background-color: white;
-  display: flex;               /* 中の文字を… */
-  align-items: center;         /* 縦の真ん中に */
-  justify-content: center;     /* 横の真ん中に */
+  object-fit: contain;         /* ロゴを切らずに全部見せる */
   flex-shrink: 0;              /* 画面が狭くても縮まない */
 }
 
@@ -388,6 +387,23 @@ body {
   font-weight: 500;
 }
 
+/* Q&A のカードを縦に並べる */
+.qa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Q&A の写真：A. の文字の位置にそろえて、答えの下に出す */
+.qa-photo {
+  display: block;
+  width: calc(100% - 30px);   /* 左にずらした分だけ幅を減らす */
+  max-width: 480px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 12px 0 0 30px;      /* 上 12px、左 30px（「A.」の横幅ぶん） */
+}
 
 /* ========== 自己紹介ページ：作品カード ========== */
 

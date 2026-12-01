@@ -21,6 +21,7 @@ export interface ProfileItem {
 export interface QAndA {
   question: string;
   answer: string;
+  photo?: string;           // 写真のファイル名（なくてもいい）
 }
 
 export interface Work { // 「ゲーム作品なら、必ずこの項目があるべき」という形のルールを決める
@@ -45,7 +46,7 @@ export interface MemberJson {
   githubUrl: string;      // githubのURL
   hobby: ProfileItem;     // 趣味
   talent: ProfileItem;    // 特技
-  qa: QAndA;              // 自由 : Q＆A
+  qa: QAndA[];            // 自由 : Q＆A
   works: Work[];          // 作品
   hidden: boolean;        // ウェブサイトに表示するか否か
 }

@@ -8,7 +8,9 @@
     "githubUrl": "",
     "hobby": { "text": "", "photo": "hobby.jpg" },
     "talent": { "text": "", "photo": "talent.jpg" },
-    "qa": { "question": "", "answer": "" },
+    "qa": [
+     { "question": "", "answer": "", "photo": "" }
+    ],
     "works": [
         {
         "title": "",

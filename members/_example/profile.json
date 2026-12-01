@@ -8,7 +8,10 @@
   "githubUrl": "https://github.com/yamada-taro",
   "hobby": { "text": "キャンプ", "photo": "hobby.jpg" },
   "talent": { "text": "けん玉", "photo": "talent.jpg" },
-  "qa": { "question": "もし宝くじが当たったら？", "answer": "自作エンジン用に最強のPCを組む" },
+  "qa": [
+    { "question": "もし宝くじが当たったら？", "answer": "自作エンジン用に最強のPCを組む", "photo": "" },
+    { "question": "最近ハマっていることは？", "answer": "自炊", "photo": "qa2.jpg" }
+  ],
   "works": [
     {
       "title": "作品タイトルA",
