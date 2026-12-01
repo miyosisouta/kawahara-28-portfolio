@@ -17,7 +17,7 @@
    - 場所はどこでも大丈夫ですが、迷ったらデスクトップにしてください（アップロードのときに見つけやすいため）
 2. その中に、[02_準備するもの.md](02_準備するもの.md) で用意した写真を入れる
 
-<img src="../docs/images/step2-folder.png" alt="デスクトップに demo-taro フォルダを作った例" width="320">
+<img src="../../docs/images/step2-folder.png" alt="デスクトップに demo-taro フォルダを作った例" width="320">
 
 **フォルダ名のルール**（ページの URL になるので大事です）
 
@@ -32,7 +32,7 @@
 2. [記入用ひな形（members/_sample/profile.json）](https://github.com/miyosisouta/kawahara-28-portfolio/blob/main/members/_sample/profile.json) を開き、中身を**まるごとコピー**して貼り付ける
    - 開いた画面の右上にある **「Copy raw file」ボタン**（四角が2つ重なったアイコン）を押すと、中身を全部コピーできます
 
-   <img src="../docs/images/step3-copy-sample.png" alt="左：GitHub の _sample/profile.json、右：VS Code の profile.json に貼り付けたところ" width="800">
+   <img src="../../docs/images/step3-copy-sample.png" alt="左：GitHub の _sample/profile.json、右：VS Code の profile.json に貼り付けたところ" width="800">
 
    左が GitHub で開いたひな形、右が自分の `profile.json` に貼り付けたところです。
 
@@ -76,7 +76,7 @@ yamada-taro/
 > 1. **左上が `miyosisouta/…` ではなく、自分のユーザー名になっている**（自分のコピーを開いている）
 > 2. **画面上の場所の表示が `kawahara-28-portfolio / members /` になっている**（members の中に入っている）
 
-<img src="../docs/images/step4-upload.png" alt="members フォルダの中で Add file から Upload files を選び、フォルダをドラッグして、緑のボタンを押す流れ" width="900">
+<img src="../../docs/images/step4-upload.png" alt="members フォルダの中で Add file から Upload files を選び、フォルダをドラッグして、緑のボタンを押す流れ" width="900">
 
 画像の赤枠の順に進めます（右上の「Add file」→ フォルダをドラッグ → 下の緑のボタン）。
 

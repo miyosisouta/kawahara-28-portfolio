@@ -2,7 +2,7 @@
 
 `profile.json` の書き方です。完成するとこうなります（[完成見本 _example](https://github.com/miyosisouta/kawahara-28-portfolio/blob/main/members/_example/profile.json)）。
 
-<img src="../../docs/images/json-example.png" alt="完成見本の profile.json" width="680">
+<img src="../../../docs/images/json-example.png" alt="完成見本の profile.json" width="680">
 
 ---
 
@@ -93,6 +93,7 @@
 
 ### pageUrl（ポートフォリオサイトの URL）
 作品のポートフォリオサイトの URL です。**まだなければ空欄 `""`** にします（**行は消さない**）。
+作り方は [ゲーム作品ページの作り方](../../02_ゲーム作品ポートフォリオページの作り方/ゲーム作品ページの作り方.md) を見てください。
 例）`"pageUrl": "https://yamada-taro.github.io/work-a/"`
 
 ---
