@@ -1,0 +1,39 @@
+{
+  "name": "竹林 尚哉",
+  "nameKana": "たけばやし なおや",
+  "nameRomaji": "Naoya Takebayashi",
+  "photo": "profile.jpg",
+  "jobs": ["グラフィックス", "エンジン開発"],
+  "comment": "見た目と処理負荷の落とし所を探すのが好きです",
+  "githubUrl": "https://github.com/TakebayashiNaoya",
+  "hobby": { "text": "ドライブ、旅行", "photo": "hobby.jpg" },
+  "talent": { "text": "溶接", "photo": "talent.jpg" },
+  "qa": [
+    { "question": "ゲームの道に進む前は？", "answer": "溶接工として3年間働いていました", "photo": "" },
+    { "question": "いちばん好きなゲームは？", "answer": "黒い砂漠。ギルドを作って占領戦で1位を取りました", "photo": "" },
+    { "question": "いちばん嬉しかったことは？", "answer": "「ぺんたくと」でU-22プログラミング・コンテスト2026の経済産業省商務情報政策局長賞をいただいたこと", "photo": "u22.jpg" }
+  ],
+  "works": [
+    {
+      "title": "ぺんたくと",
+      "genre": "3Dアクション",
+      "thumbnail": "pentakt.jpg",
+      "platforms": ["自作エンジン", "DirectX 12"],
+      "teamSize": 4,
+      "role": "リーダー、エンジン（描画・PBR・海・当たり判定・処理負荷の改善）",
+      "period": "10か月",
+      "pageUrl": "https://takebayashinaoya.github.io/PENTAKT_Portfolio.github.io/"
+    },
+    {
+      "title": "FANGS OF RAGNAROK",
+      "genre": "3Dアクション（ソウルライク）",
+      "thumbnail": "fangs-of-ragnarok.jpg",
+      "platforms": ["自作エンジン", "DirectX 12"],
+      "teamSize": 1,
+      "role": "",
+      "period": "制作中（2026年11月〜）",
+      "pageUrl": "https://takebayashinaoya.github.io/FANGS-OF-RAGNAROK_Portfolio.github.io/"
+    }
+  ],
+  "hidden": false
+}
