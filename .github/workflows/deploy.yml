@@ -20,10 +20,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # ① 組み立て係：ビルドして、公開用ファイル（github-pages）をアップロードするまで
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout  # リポジトリのファイルを取ってくる
@@ -43,6 +41,17 @@ jobs:
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: './dist'
+
+  # ② 公開係：build が終わってから、別のパソコンで公開だけをする
+  # 同じ job の中でアップロード直後に公開しようとすると、GitHub がまだファイルを
+  # 一覧に載せておらず「github-pages が見つからない」で失敗することがあるため、job を分けている
+  deploy:
+    needs: build  # build が成功してから動く
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages  # 公開！
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
